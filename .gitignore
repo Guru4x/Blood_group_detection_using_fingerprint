@@ -1,0 +1,22 @@
+# Python virtual environment
+blood/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Model files (optional - keep if within GitHub limits)
+# *.h5
+
